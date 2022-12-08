@@ -17,3 +17,10 @@ Using ngrok to "portforward" your socket server, can seem confusing. This guide 
     - FREEBSD
         - [64-Bit](https://bin.equinox.io/c/bNyj1mQVY4c/ngrok-v3-stable-freebsd-amd64.tgz)
         - [32-Bit](https://bin.equinox.io/c/bNyj1mQVY4c/ngrok-v3-stable-freebsd-386.tgz)
+3. Add your Authentication to your ngrok
+
+**IT WILL LOOK LIKE BELOW IN THE DASHBOARD**
+    <img src="https://i.imgur.com/GCUjA8s.png" width="1024">
+
+4. Start a NGROK Tunnel via `ngrok http <SERVER_PORT>`
+5. Input the ngrok link into Client HOST
