@@ -22,5 +22,8 @@ Using ngrok to "portforward" your socket server, can seem confusing. This guide 
 **IT WILL LOOK LIKE BELOW IN THE DASHBOARD**
     <img src="https://i.imgur.com/GCUjA8s.png" width="1024">
 
-4. Start a NGROK Tunnel via `ngrok http <SERVER_PORT>`
-5. Input the ngrok link into Client HOST
+4. Start a NGROK Tunnel via `ngrok tcp<SERVER_PORT>`
+5. Put in the following details into the lines
+```py
+HOST = x.tcp.ngrok.io # ex: 4.tcp.ngrok.io
+PORT = PORT # 17806 (from 4.tcp.ngrok.io:17806)
